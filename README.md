@@ -12,4 +12,4 @@
 
 压缩包包含 Python 源码、网页、知识库资料、Conan 模型及离线环境。源码说明见包内 `CODE_GUIDE.md`。
 
-ZIP SHA-256: `d7b65df3bab51a9c0eaa751630bb76f2a55f7c1f184c30ace4d608ed9c2ce779`
+ZIP SHA-256: `161f4e38f9f92a7cb2bd94a9bc230739219a1f53767750abebc919a80a03ce01`
